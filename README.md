@@ -27,5 +27,4 @@ Mariam  Atef Ali- Mohamed Ahmed Abobakr
 الطُّمُوحُ يَرْسُمُ الْحُلْمَ، وَالتَّخْطِيطُ يُحَدِّدُ الطَّرِيقَ، وَإِرَادَةُ تَصْنَعُ الْإِنْجَازَ.
 ابْتِكَارُ تَجَارِبَ تَفَاعُلِيَّةٍ اسْتِثْنَائِيَّةٍ تُثْرِي رِحْلَةَ زُوَّارِ الْمُتْحَفِ، وَتَمْزِجُ بَيْنَ الْمُتْعَةِ وَالْمَعْرِفَةِ وَالاكْتِشَافِ.
 رابط العرض التقديم للمشروع تفاعلي:https://gemini.google.com/share/dd94954423587c8cfcf336a89bd653b0?social_preview=true&skid=7c84b925-5973-48c2-b9b3-87952b344279&pli=1
-الدريف:https://drive.google.com/drive/folders/1hLpUmULrSajFGi5x_txEQExwQzBGK8gN?usp=sharing
-.
+الدرايف:https://drive.google.com/drive/folders/12c3PiMd1hOh8lGFuOynIJ3V3fybPwqZP?usp=sharing.
